@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://linkshelf-offline-preview.specominc-8465.chatgpt.site/sitemap.xml
